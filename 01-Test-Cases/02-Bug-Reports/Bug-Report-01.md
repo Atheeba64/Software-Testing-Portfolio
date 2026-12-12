@@ -1,25 +1,34 @@
-# Bug Report 01
-
-**Bug Title:** Login button accepts empty input
+# Potential Bug 01 – Login Button Accepts Empty Input
 
 **Module:** User Authentication
 
-**Severity:** Medium
+**Severity:** Medium (Provisional)
 
-**Priority:** High
+**Priority:** High (Provisional)
 
 **Precondition:** Login page is accessible.
 
-**Steps to Reproduce:**
+## Steps to Reproduce
+
 1. Open the login page.
-2. Leave username empty.
-3. Leave password empty.
-4. Click Login.
+2. Leave the username field empty.
+3. Leave the password field empty.
+4. Click the Login button.
 
-**Expected Result:**
-The application should display validation messages.
+## Expected Result
 
-**Actual Result:**
-To be recorded after testing.
+The application should prevent login and display appropriate validation messages for the empty fields.
 
-**Status:** Not Yet Verified
+## Actual Result
+
+Not yet verified. Actual behaviour will be recorded after executing the test.
+
+## Status
+
+Not Yet Verified
+
+## Additional Notes
+
+- This is a potential defect identified during test case design.
+- The issue must be reproduced before confirming it as a valid bug.
+- Severity and priority are provisional and should be reassessed after verification.
