@@ -13,7 +13,7 @@ To verify that the login functionality works correctly under valid, invalid, and
 | TC01 | Valid login | Valid username and password | User should successfully log in and access the application. | Login successful. User redirected to Products page. | Passed |
 | TC02 | Invalid password | Valid username, incorrect password | Appropriate error message should be displayed. | Application rejected login and displayed: "Username and password do not match any user in this service." | Passed |
 | TC03 | Invalid username | Incorrect username | Login should be rejected with an appropriate error message. | Application rejected login and displayed an invalid username/password error message. | Passed |
-| TC04 | Empty username | Empty username, valid password | Username validation message should be displayed. | Not Executed | Not Tested |
+| TC04 | Empty username | Empty username, valid password | Username validation message should be displayed. |Application displayed a username required validation message and prevented login. | Passed |
 | TC05 | Empty password | Valid username, empty password | Password validation message should be displayed. | Not Executed | Not Tested |
 | TC06 | Both fields empty | No input | Required field validation should be displayed. | Not Executed | Not Tested |
 | TC07 | Password masking | Enter password | Password characters should remain masked. | Not Executed | Not Tested |
@@ -26,11 +26,11 @@ To verify that the login functionality works correctly under valid, invalid, and
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 10 |
-| Executed | 3 |
-| Passed | 3 |
+| Executed | 4 |
+| Passed | 4 |
 | Failed | 0 |
 | Blocked | 0 |
-| Pending | 7 |
+| Pending | 6 |
 
 ## Notes
 - These test cases are designed for manual functional testing.
