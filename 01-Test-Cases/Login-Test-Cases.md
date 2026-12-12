@@ -1,24 +1,36 @@
 # Login Application – Test Cases
 
-**Module:** User Login
-
+**Module:** User Login  
 **Testing Type:** Manual Functional Testing
 
-**Objective:** To verify that the login functionality works correctly under different conditions.
+## Objective
+To verify that the login functionality works correctly under valid, invalid, and boundary input conditions.
 
-| Test ID | Test Scenario | Test Data | Expected Result |
-|---|---|---|---|
-| TC01 | Valid login | Valid username and password | Login successful |
-| TC02 | Invalid password | Valid username, wrong password | Error message displayed |
-| TC03 | Invalid username | Wrong username | Login rejected |
-| TC04 | Empty username | Password entered | Username validation displayed |
-| TC05 | Empty password | Username entered | Password validation displayed |
-| TC06 | Both fields empty | No input | Required field validation |
-| TC07 | Password masking | Enter password | Password characters masked |
-| TC08 | Special characters | Special characters in input | Application handles input safely |
-| TC09 | Multiple login attempts | Repeated invalid login | Expected security behaviour |
-| TC10 | Logout | Click logout | User successfully logged out |
+## Test Cases
 
-**Test Execution Status:** To Be Tested
+| Test ID | Test Scenario | Test Data | Expected Result | Actual Result | Status |
+|---|---|---|---|---|---|
+| TC01 | Valid login | Valid username and password | User should successfully log in and access the application. | Not Executed | Not Tested |
+| TC02 | Invalid password | Valid username, incorrect password | Appropriate error message should be displayed. | Not Executed | Not Tested |
+| TC03 | Invalid username | Incorrect username | Login should be rejected with an appropriate error message. | Not Executed | Not Tested |
+| TC04 | Empty username | Empty username, valid password | Username validation message should be displayed. | Not Executed | Not Tested |
+| TC05 | Empty password | Valid username, empty password | Password validation message should be displayed. | Not Executed | Not Tested |
+| TC06 | Both fields empty | No input | Required field validation should be displayed. | Not Executed | Not Tested |
+| TC07 | Password masking | Enter password | Password characters should remain masked. | Not Executed | Not Tested |
+| TC08 | Special characters | Special characters in input | Application should handle input safely. | Not Executed | Not Tested |
+| TC09 | Multiple login attempts | Repeated invalid login attempts | Application should follow its expected authentication and security behaviour. | Not Executed | Not Tested |
+| TC10 | Logout | Click logout after successful login | User session should end and protected pages should no longer be accessible. | Not Executed | Not Tested |
 
-**Note:** These are designed test scenarios. Actual results will be recorded after execution.
+## Test Execution Summary
+
+**Total Test Cases:** 10  
+**Executed:** 0  
+**Passed:** 0  
+**Failed:** 0  
+**Blocked:** 0  
+**Pending:** 10
+
+## Notes
+- These test cases are designed for manual functional testing.
+- Actual results and statuses must be updated after executing each test.
+- Security-related behaviour should be verified against the application's requirements.
