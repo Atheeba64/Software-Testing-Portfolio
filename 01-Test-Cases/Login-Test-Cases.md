@@ -10,7 +10,7 @@ To verify that the login functionality works correctly under valid, invalid, and
 
 | Test ID | Test Scenario | Test Data | Expected Result | Actual Result | Status |
 |---|---|---|---|---|---|
-| TC01 | Valid login | Valid username and password | User should successfully log in and access the application. | Not Executed | Not Tested |
+| TC01 | Valid login | Valid username and password | User should successfully log in and access the application. | Login successful. User redirected to Products page. | Passed |
 | TC02 | Invalid password | Valid username, incorrect password | Appropriate error message should be displayed. | Not Executed | Not Tested |
 | TC03 | Invalid username | Incorrect username | Login should be rejected with an appropriate error message. | Not Executed | Not Tested |
 | TC04 | Empty username | Empty username, valid password | Username validation message should be displayed. | Not Executed | Not Tested |
@@ -23,12 +23,16 @@ To verify that the login functionality works correctly under valid, invalid, and
 
 ## Test Execution Summary
 
-**Total Test Cases:** 10  
-**Executed:** 0  
-**Passed:** 0  
-**Failed:** 0  
-**Blocked:** 0  
-**Pending:** 10
+## Test Execution Summary
+
+| Metric | Count |
+|---|---:|
+| Total Test Cases | 10 |
+| Executed | 1 |
+| Passed | 1 |
+| Failed | 0 |
+| Blocked | 0 |
+| Pending | 9 |
 
 ## Notes
 - These test cases are designed for manual functional testing.
