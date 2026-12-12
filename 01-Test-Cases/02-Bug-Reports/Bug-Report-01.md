@@ -1,10 +1,10 @@
-# Potential Bug 01 – Login Button Accepts Empty Input
+# Bug Report 01 – Empty Login Validation
 
 **Module:** User Authentication
 
-**Severity:** Medium (Provisional)
+**Severity:** Not Applicable
 
-**Priority:** High (Provisional)
+**Priority:** Not Applicable
 
 **Precondition:** Login page is accessible.
 
@@ -21,14 +21,15 @@ The application should prevent login and display appropriate validation messages
 
 ## Actual Result
 
-Not yet verified. Actual behaviour will be recorded after executing the test.
+The application displayed a required-field validation message and prevented login.
 
 ## Status
 
-Not Yet Verified
+Not Reproducible – No Defect Identified
 
 ## Additional Notes
 
-- This is a potential defect identified during test case design.
-- The issue must be reproduced before confirming it as a valid bug.
-- Severity and priority are provisional and should be reassessed after verification.
+- The suspected issue was tested using the Sauce Demo application.
+- The application behaved as expected during the test.
+- No defect was identified for this scenario.
+- The original potential bug was closed based on the observed test result.
