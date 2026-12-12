@@ -1,6 +1,6 @@
 # Software Testing Summary
 
-**Project:** Sample Login Application
+**Project:** Sauce Demo – Login Functionality Testing
 
 **Testing Approach:** Manual Functional Testing
 
@@ -12,7 +12,7 @@
 - Login Validation Testing
 - Potential Defect Identification
 - Defect Documentation
-- Test Summary Preparation
+- Test Execution and Reporting
 
 ## Test Coverage
 
@@ -28,23 +28,31 @@
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 10 |
-| Executed | 0 |
-| Passed | 0 |
+| Executed | 10 |
+| Passed | 10 |
 | Failed | 0 |
 | Blocked | 0 |
-| Pending | 10 |
+| Pending | 0 |
 
-**Execution Status:** Test execution is pending. Actual results will be updated after testing.
+**Execution Status:** All 10 test cases were executed. All 10 passed during the recorded test execution.
+
+## Defect Summary
+
+- Potential empty-login validation issue was investigated.
+- The application displayed validation messages and prevented login.
+- No defect was identified for this scenario.
+- The potential bug report was closed as Not Reproducible.
 
 ## Key Learning Outcomes
 
 - Understanding manual functional testing fundamentals.
 - Designing structured test cases.
-- Identifying potential application defects.
-- Documenting defects with clear reproduction steps.
-- Understanding expected and actual results.
-- Learning software quality assurance practices.
+- Executing positive and negative test scenarios.
+- Identifying and documenting potential application defects.
+- Comparing expected and actual results.
+- Recording test execution results.
+- Understanding software quality assurance practices.
 
 ## Conclusion
 
-This portfolio demonstrates the preparation of manual software testing documentation for a sample login application. Test execution and defect verification are pending.
+This portfolio demonstrates manual functional testing of the Sauce Demo application, including test case design, execution, result documentation, and defect verification. All 10 recorded test cases passed during the testing process.
