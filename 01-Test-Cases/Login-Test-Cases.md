@@ -16,7 +16,7 @@ To verify that the login functionality works correctly under valid, invalid, and
 | TC04 | Empty username | Empty username, valid password | Username validation message should be displayed. |Application displayed a username required validation message and prevented login. | Passed |
 | TC05 | Empty password | Valid username, empty password | Password validation message should be displayed. | Application displayed a password required validation message and prevented login. | Passed |
 | TC06 | Both fields empty | No input | Required field validation should be displayed. | Application displayed a required field validation message and prevented login. | Passed |
-| TC07 | Password masking | Enter password | Password characters should remain masked. | Not Executed | Not Tested |
+| TC07 | Password masking | Enter password | Password characters should remain masked. | Password characters were displayed in masked format. | Passed |
 | TC08 | Special characters | Special characters in input | Application should handle input safely. | Not Executed | Not Tested |
 | TC09 | Multiple login attempts | Repeated invalid login attempts | Application should follow its expected authentication and security behaviour. | Not Executed | Not Tested |
 | TC10 | Logout | Click logout after successful login | User session should end and protected pages should no longer be accessible. | Not Executed | Not Tested |
@@ -26,11 +26,11 @@ To verify that the login functionality works correctly under valid, invalid, and
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 10 |
-| Executed | 6 |
-| Passed | 6 |
+| Executed | 7 |
+| Passed | 7 |
 | Failed | 0 |
 | Blocked | 0 |
-| Pending | 4 |
+| Pending | 3 |
 
 ## Notes
 - These test cases are designed for manual functional testing.
