@@ -19,18 +19,18 @@ To verify that the login functionality works correctly under valid, invalid, and
 | TC07 | Password masking | Enter password | Password characters should remain masked. | Password characters were displayed in masked format. | Passed |
 | TC08 | Special characters | Special characters in input | Application should handle input safely. | Application rejected invalid credentials containing special characters and displayed an appropriate error message. | Passed |
 | TC09 | Multiple login attempts | Repeated invalid login attempts | Application should follow its expected authentication and security behaviour. | Not Executed | Not Tested |
-| TC10 | Logout | Click logout after successful login | User session should end and protected pages should no longer be accessible. | Not Executed | Not Tested |
+| TC10 | Logout | Click logout after successful login | User session should end and protected pages should no longer be accessible. | User successfully logged out and access to the protected inventory page was prevented. | Passed |
 
 ## Test Execution Summary
 
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 10 |
-| Executed | 8 |
-| Passed | 8 |
+| Executed | 9 |
+| Passed | 9 |
 | Failed | 0 |
 | Blocked | 0 |
-| Pending | 2 |
+| Pending | 1 |
 
 ## Notes
 - These test cases are designed for manual functional testing.
